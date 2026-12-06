@@ -7,7 +7,7 @@ redesigned to migrate Value Connect's content, branding, and services.
 
 ## Tech Stack
 
-- Static HTML (single page: `index.html`)
+- Static HTML (13 pages in the project root)
 - [Tailwind CSS v4](https://tailwindcss.com/) compiled with the Tailwind CLI
 - [Alpine.js](https://alpinejs.dev/) via CDN (menus and small interactions)
 - [Inter](https://fonts.bunny.net/) web font via bunny.net
@@ -39,10 +39,14 @@ npm run watch      # rebuild on change during development
 ## Project Structure
 
 ```
-index.html         # Page markup
+index.html         # Homepage
+*.html             # Other pages (About, Founder, Services, Testimonials, Media, Contact)
+favicon.ico        # Browser favicon
 src/input.css      # Tailwind CSS source (directives, theme, shared components)
 assets/css/        # Compiled stylesheet (style.css, generated)
-assets/            # Images (photo + project thumbnails)
+assets/favicon/    # Favicon PNGs and Apple touch icon
+assets/            # Images (hero, founder portrait, video poster, client logos,
+                   #   site logo, glass background)
 ```
 
 ## Credits
