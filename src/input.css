@@ -86,24 +86,6 @@
     }
   }
 
-  /* Frames draw the highlight above their image or tinted content */
-  .vc-glass-frame {
-    position: relative;
-    box-shadow: 0 20px 36px -20px var(--glass-shade);
-
-    &::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      background-image: linear-gradient(145deg, var(--glass-sheen), transparent 45%);
-      box-shadow:
-        inset 0 1px 0 var(--glass-light),
-        inset 0 0 0 1px var(--glass-edge);
-    }
-  }
-
   /* Photos keep only the soft drop shadow: nothing is drawn over the image */
   .vc-photo-frame {
     box-shadow: 0 20px 36px -20px var(--glass-shade);
